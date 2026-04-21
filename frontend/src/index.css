@@ -1,0 +1,12 @@
+body {
+  font-family: sans-serif;
+}
+
+.nav a {
+  color: #999;
+}
+
+.nav a.active {
+  color: black;
+  font-weight: bold;
+}
